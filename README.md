@@ -17,7 +17,6 @@
 ## Steam好友列表
 | Avatar                                                                            | Name                        | steamid                                                                     | is_friend   | BFD                 | removed_time        | Remark   |
 |:----------------------------------------------------------------------------------|:----------------------------|:----------------------------------------------------------------------------|:------------|:--------------------|:--------------------|:---------|
-13 00:34:02 |          |
 | ![](https://avatars.steamstatic.com/cda4eccdcc4ad5052c3d34416ce13189c74f5fa3.jpg) | Mogwai                      | [76561198033347457](https://steamcommunity.com/profiles/76561198033347457/) | ✅           | 2026-06-23 07:09:22 |                     |          |
 | ![](https://avatars.steamstatic.com/678e0cbeaeb25e61fd9641ef4f3fff73ceedbba8.jpg) | 你大电还有吗？有的话麻烦都给我             | [76561198885979117](https://steamcommunity.com/profiles/76561198885979117/) | ✅           | 2024-11-06 12:36:33 |                     |          |
 | ![](https://avatars.steamstatic.com/734d4df42228639599454dc95023709603d37cbf.jpg) | KAI                         | [76561199635366735](https://steamcommunity.com/profiles/76561199635366735/) | ✅           | 2026-03-26 09:05:57 |                     |          |
